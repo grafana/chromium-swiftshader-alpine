@@ -1,5 +1,5 @@
 # Renovate and CI/CD interact with the following line. Keep its format as it is.
-ARG ALPINE_VERSION=3.24.4@sha256:f59abe656b692d901e184be3445e084786602108599d2a51d229c0f5a48c71bf
+ARG ALPINE_VERSION=3.25.0@sha256:69447917796609cfd4bc55d0e4989e311549510ca3c5ee4eb768e25dce5f78bc
 
 FROM alpine:${ALPINE_VERSION}
 
@@ -9,7 +9,7 @@ RUN apk add --no-cache --upgrade ca-certificates ca-certificates-bundle
 RUN apk add --no-cache font-noto font-noto-cjk
 
 # Renovate and CI/CD interact with the following line. Keep its format as it is.
-ARG CHROMIUM_VERSION=156.0.8078.79-r0
+ARG CHROMIUM_VERSION=158.0.8127.107-r0
 # chromium-swiftshader r1 (musl stack-limit fix, aports@a4485411) fixes CVE-2026-87534,
 # CVE-2026-87544, CVE-2026-87595, CVE-2026-87643, CVE-2026-87646, CVE-2026-87650.
 # Not yet backported to v3.24 stable community. Enabling edge here pulls chromium's
